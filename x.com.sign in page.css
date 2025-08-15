@@ -1,0 +1,181 @@
+body
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-width: 100vh;
+    background-color: black !important;
+
+
+    z-index: 1;
+}
+.d1
+{
+    position: relative;
+}
+.img1
+{
+    width: 65px;
+}
+.img1-d
+{
+    position: absolute;
+    top: 0;
+    left: 120px;
+}
+.google-icon
+{
+    width: 20px;
+    margin-right: 8px;
+}
+.sign-up-google-d
+{
+    position: absolute;
+    left: 25px;
+    top: 120px;
+}
+.sign-up-google-b
+{
+    width: 250px;
+    border-radius: 30px;
+    height: 40px;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: rgb(55, 55, 55);
+    font-weight: bold;
+    font-size: 14px;
+}
+.t1-d
+{
+    position: absolute;
+    top: 70px;
+    left: 60px;
+}
+.t1
+{
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+.apple-icon
+{
+    width: 20px;
+}
+.sign-up-apple-d
+{
+    position: absolute;
+    top: 175px;
+    left: 25px;
+}
+.sign-up-apple-b
+{
+    width: 250px;
+    border-radius: 30px;
+    height: 40px;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: rgb(55, 55, 55);
+    font-weight: bold;
+    font-size: 14px;
+}
+.left-line
+{
+    width: 300px;
+    position: absolute;
+    top: 220px;
+    font-size: 50px;
+    color: rgb(50, 50, 50);
+    left: 0;}
+.right-line
+{
+    position: absolute;
+    top: 220px;
+    font-size: 50px;
+    color: rgb(50, 50, 50);
+    right: 0;
+ 
+}
+.or-d
+{
+    position: absolute;
+    top: 240px;
+    left: 140px;
+}
+.or-t
+{
+    font-size: 17px;
+    color: rgb(50, 50, 50);
+    font-weight: bold;
+}
+.create-account-d
+{
+    position: absolute;
+    top: 270px;
+    left: 25px;
+}
+.create-account-b
+{
+    width: 250px;
+    border-radius: 30px;
+    height: 40px;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(2, 232, 236);
+}
+.create-account-t
+{
+    color: white;
+    font-size: 16px;
+}
+.text-d
+{
+    color: rgb(99, 98, 98);
+    position: absolute;
+    top: 320px;
+    width: 250px;
+    left: 25px;
+    font-size: 15px;
+}
+.text-t
+{
+    color: rgb(6, 151, 255);
+}
+.alr-t-d
+{
+    color: white;
+    position: absolute;
+    top: 395px;
+    left: 55px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.sign-in-d
+{
+    position: absolute;
+    top: 420px;
+    left: 25px;
+}
+.sign-in-b
+{
+       width: 250px;
+    border-radius: 30px;
+    height: 40px;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: rgb(46, 153, 153);
+    font-weight: bold;
+    font-size: 14px;
+}
